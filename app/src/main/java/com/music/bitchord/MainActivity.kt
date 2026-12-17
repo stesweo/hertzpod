@@ -14,6 +14,7 @@ import android.widget.Toast
 import androidx.activity.compose.BackHandler
 import androidx.activity.compose.rememberLauncherForActivityResult
 import androidx.activity.compose.setContent
+import com.music.bitchord.ipod.IPodReturnButton
 import androidx.activity.enableEdgeToEdge
 import androidx.activity.result.contract.ActivityResultContracts
 import androidx.appcompat.app.AppCompatActivity
@@ -506,7 +507,7 @@ class MainActivity : AppCompatActivity() {
                             windowHeight = maxHeight,
                             appBackdrop = appBackdrop,
                         )
-                        com.music.bitchord.ipod.IPodReturnButton()
+                        IPodReturnButton()
                     }
                 }
                 }

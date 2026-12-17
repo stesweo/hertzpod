@@ -372,11 +372,12 @@ fun IPodApp(onOpenHertz: () -> Unit) {
         }
         if (landscape) {
             val wheelSize = min(maxHeight * 0.85f, maxWidth * 0.38f)
+            val screenWidth = maxWidth - wheelSize - 56.dp
             Box(Modifier.fillMaxSize().padding(16.dp)) {
                 screen(
                     Modifier
                         .align(Alignment.CenterStart)
-                        .width(maxWidth - wheelSize - 56.dp)
+                        .width(screenWidth)
                         .fillMaxSize(),
                 )
                 ClickWheel(wheelSize, body, ::scroll, ::button, Modifier.align(Alignment.CenterEnd))
