@@ -1,0 +1,294 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="analysis_complete">analysed</string>
+    <string name="analysis_in_progress">analysing…</string>
+    <string name="analysis_refining">analysed, refining…</string>
+    <string name="audio_output">audio output</string>
+    <string name="audio_output_playing">playing here</string>
+    <string name="audio_pipeline">audio pipeline</string>
+    <string name="automix_analysis_status">automix · this song: %1$s · next: %2$s</string>
+    <string name="automix_not_supported_video">automix not supported on video songs</string>
+    <string name="best_part">best part</string>
+    <string name="best_part_description">skip to the best part</string>
+    <string name="automix_stopped_in_party">automix: stopped in listen together</string>
+    <string name="autoplay">autoplay</string>
+    <string name="autoplay_empty_description">similar music will keep playing</string>
+    <string name="autoplay_off">autoplay off</string>
+    <string name="autoplay_on">autoplay on</string>
+    <string name="autoplay_queue_description">similar music, selected to play next</string>
+    <string name="bit_depth">%1$d-bit</string>
+    <string name="cancel">cancel</string>
+    <string name="cast">cast</string>
+    <string name="cast_casting">casting</string>
+    <string name="cast_connecting">connecting…</string>
+    <string name="cast_row_subtitle">chromecast and google cast speakers</string>
+    <string name="watch_output">watch</string>
+    <string name="watch_output_subtitle">play on your watch’s speaker or headphones</string>
+    <string name="channel_count">%1$d ch</string>
+    <string name="choose_lyrics_provider">choose lyrics provider</string>
+    <string name="clear">clear</string>
+    <string name="close_lyrics">close lyrics</string>
+    <string name="data_saver">data-saver</string>
+    <string name="decrease_lyrics_offset">decrease lyrics offset</string>
+    <string name="downgraded_from">↓ from %1$s</string>
+    <string name="drag_to_reorder">drag to reorder</string>
+    <string name="failed">failed</string>
+    <string name="hi_res_lossless">hi-res lossless</string>
+    <string name="high_quality">high quality</string>
+    <string name="high_quality_upgrading">high quality, upgrading</string>
+    <string name="increase_lyrics_offset">increase lyrics offset</string>
+    <string name="instrumental">instrumental</string>
+    <string name="like">like</string>
+    <string name="listen_together">listen together</string>
+    <string name="listen_together_away">away — their slot is held</string>
+    <string name="listen_together_host">host</string>
+    <string name="listen_together_in_party">in a party · %1$s</string>
+    <string name="listen_together_jam">%1$s’s jam</string>
+    <string name="listen_together_jam_unnamed">listening together</string>
+    <string name="listen_together_manage">manage</string>
+    <string name="listen_together_open">listen together</string>
+    <string name="listen_together_open_count">listening together · %1$d</string>
+    <string name="listen_together_you">you</string>
+    <string name="mixing">mixing</string>
+    <string name="lossless">lossless</string>
+    <string name="lyrics_already_in_language">these lyrics are already in %1$s</string>
+    <string name="lyrics_already_romanized">these lyrics already use latin characters</string>
+    <string name="lyrics_by">lyrics by %1$s</string>
+    <string-array name="lyrics_intro_lines">
+        <item>the beat is landing</item>
+        <item>the song is starting</item>
+        <item>warming up</item>
+        <item>setting the mood</item>
+        <item>bass first, words later</item>
+        <item>wait for it</item>
+        <item>feel that build</item>
+        <item>just the groove for now</item>
+        <item>the hook is on the way</item>
+        <item>let it breathe</item>
+        <item>cue the vocals</item>
+        <item>first notes in</item>
+    </string-array>
+    <string-array name="lyrics_loading_lines">
+        <item>getting the lyrics</item>
+        <item>finding the words</item>
+        <item>fetching the verses</item>
+        <item>lyrics are loading</item>
+        <item>checking the lyric sheet</item>
+        <item>searching the songbook</item>
+        <item>lining up the lyrics</item>
+        <item>words are on the way</item>
+        <item>checking the archives</item>
+        <item>finding the right words</item>
+        <item>lyrics are coming together</item>
+        <item>almost found the words</item>
+    </string-array>
+    <string name="lyrics_not_available">lyrics not available</string>
+    <string name="lyrics_offset">lyrics offset</string>
+    <string name="lyrics_offset_description">positive values show lyrics later</string>
+    <string name="lyrics_offset_reset">reset</string>
+    <string name="lyrics_provider_current">current provider</string>
+    <string name="lyrics_provider_fetching">fetching lyrics…</string>
+    <string name="lyrics_provider_found">lyrics found · tap to use</string>
+    <string name="lyrics_provider_not_fetched">tap to fetch</string>
+    <string name="lyrics_provider_not_found">lyrics not found</string>
+    <string name="lyrics_romanization_unavailable">romanization is unavailable for these lyrics</string>
+    <string name="lyrics_romanized">romanized pronunciation</string>
+    <string name="lyrics_saved_with_download">lyrics saved with this download</string>
+    <string name="lyrics_share_pick_limit">card is full</string>
+    <string name="lyrics_translated_to">translated to %1$s</string>
+    <string name="lyrics_translation_unavailable">translation is unavailable right now</string>
+    <string name="medium_quality">medium quality</string>
+    <string name="mono">mono</string>
+    <string name="more">more</string>
+    <string name="next_from">next from: %1$s</string>
+    <string name="next_in_queue">next in queue</string>
+    <string name="no_lyrics_for_track">no lyrics for this track</string>
+    <string name="no_lyrics_found">no lyrics found</string>
+    <string name="now_playing">now playing</string>
+    <string name="previously_played">previously played</string>
+    <string name="open_lyrics">lyrics</string>
+    <string name="pause">pause</string>
+    <string name="play">play</string>
+    <string name="played_by">played by %1$s</string>
+    <string name="playing_from">playing from %1$s</string>
+    <string name="playing_radio">playing %1$s radio</string>
+    <string name="queue">queue</string>
+    <string name="remove_from_liked">remove from liked music</string>
+    <string name="add_to_queue">add to queue</string>
+    <string name="remove_from_queue">remove from queue</string>
+    <string name="repeat_all">repeat all</string>
+    <string name="repeat_off">repeat off</string>
+    <string name="repeat_one">repeat one</string>
+    <string name="romanize_lyrics">romanize lyrics</string>
+    <string name="romanizing_lyrics">romanizing lyrics…</string>
+    <string name="show_original_lyrics">show original lyrics</string>
+    <string name="shuffle_off">shuffle off</string>
+    <string name="shuffle_on">shuffle on</string>
+    <string name="stereo">stereo</string>
+    <string name="translate_lyrics">translate lyrics</string>
+    <string name="translating_lyrics_to">translating to %1$s…</string>
+    <string name="up_next">up next</string>
+    <string name="upgrading_quality">upgrading quality</string>
+    <string name="waiting">waiting</string>
+    <string name="widget_next">next</string>
+    <string name="widget_previous">previous</string>
+    <string name="wired_headphones">wired headphones</string>
+    <string name="usb_audio">usb audio</string>
+    <string name="hdmi_output">hdmi</string>
+    <string name="personal_phone">%1$s’s phone</string>
+    <string name="this_phone">this phone</string>
+    <string name="albums">albums</string>
+    <string name="artists">artists</string>
+    <string name="card_plays_format">%1$s plays</string>
+    <string name="card_songs_format">%1$s songs</string>
+    <string name="card_views_format">%1$s views</string>
+    <string name="clear_search">clear search</string>
+    <string name="downloaded">downloaded</string>
+    <string name="explore">explore</string>
+    <string name="library">library</string>
+    <string name="library_sign_in_description">sign in to your google account to see your liked songs, playlists, and youtube music history.</string>
+    <string name="new_playlist">new playlist</string>
+    <string name="on_device">on device</string>
+    <string name="personalized_recommendations">get personalized recommendations for you</string>
+    <string name="pinned">pinned</string>
+    <string name="play_next">play next</string>
+    <string name="playlist">playlist</string>
+    <string name="playlist_action">playlist</string>
+    <string name="playlists">playlists</string>
+    <string name="recent_search_edit">edit “%1$s”</string>
+    <string name="recent_search_remove">remove “%1$s” from recent searches</string>
+    <string name="recent_searches">recent searches</string>
+    <string name="replay_subtitle">your top songs, artists, albums and genres</string>
+    <string name="retry">retry</string>
+    <string name="saved_to_youtube_music">saved to youtube music</string>
+    <string name="search">search</string>
+    <string name="search_empty">search the music on this device.</string>
+    <string name="search_hint">artists, songs, lyrics and more</string>
+    <string name="search_library_empty">search your songs, artists and albums.</string>
+    <string name="search_library_hint">songs, artists and albums</string>
+    <string name="search_addons_hint">search your addons</string>
+    <string name="search_addons_empty">search every enabled addon at once. tracks play straight from the addon.</string>
+    <string name="search_addons_no_results">no addon has “%1$s”.</string>
+    <string name="search_library_no_results">nothing on this device matches “%1$s”.</string>
+    <string name="selected">selected</string>
+    <string name="share">share</string>
+    <string name="shelf_artists_on_the_rise">artists on the rise</string>
+    <string name="shelf_chart">chart</string>
+    <string name="shelf_charts">charts</string>
+    <string name="shelf_concerts">concerts</string>
+    <string name="shelf_featured_playlists_for_you">featured playlists for you</string>
+    <string name="shelf_for_you">for you</string>
+    <string name="shelf_forgotten_favorites">forgotten favorites</string>
+    <string name="shelf_from_the_community">from the community</string>
+    <string name="shelf_from_your_library">from your library</string>
+    <string name="shelf_hits_today">hits today</string>
+    <string name="shelf_listen_again">listen again</string>
+    <string name="shelf_mixed_for_you">mixed for you</string>
+    <string name="shelf_new_releases">new releases</string>
+    <string name="shelf_quick_picks">quick picks</string>
+    <string name="shelf_recents">recents</string>
+    <string name="shelf_recommended_music_videos">recommended music videos</string>
+    <string name="shelf_shorts">shorts</string>
+    <string name="shelf_similar_to">similar to %1$s</string>
+    <string name="shelf_single">single</string>
+    <string name="shelf_song_item">song</string>
+    <string name="shelf_top_music_videos">top music videos</string>
+    <string name="shelf_top_tunes_right_now">top tunes right now</string>
+    <string name="shelf_trending">trending</string>
+    <string name="shelf_trending_community_playlists">trending community playlists</string>
+    <string name="shelf_youtube_charts">youtube charts</string>
+    <string name="show_all">show all</string>
+    <string name="sign_in">sign in</string>
+    <string name="sign_in_youtube_music">sign in to youtube music</string>
+    <string name="subscriptions">subscriptions</string>
+    <string name="your_replay">your replay</string>
+    <string name="your_listening_experience">your listening experience</string>
+    <string name="default_replay_holder">hertz listener</string>
+    <string name="member_since">member since</string>
+    <string name="import_spotify">import spotify</string>
+    <string name="import_spotify_subtitle">from a playlist link</string>
+    <string name="sign_in_with_google">sign in with google</string>
+    <string name="top_picks_for_you">top picks for you</string>
+    <string name="top_pick_made_for_you">made for you</string>
+    <string name="mixes_yours">your mixes</string>
+    <string name="mixes_none">no mixes yet. keep listening and youtube music will make some for you.</string>
+    <string name="top_pick_mood_for_you">mood for you</string>
+    <string name="top_pick_featuring">featuring %1$s</string>
+    <string name="top_pick_and_similar">%1$s &amp; similar artists</string>
+    <string name="top_pick_named_station">%1$s’s station</string>
+    <string name="top_pick_your_station">your station</string>
+    <string name="top_pick_discovery_station">discovery station</string>
+    <string name="top_pick_new_from">new from %1$s</string>
+    <string name="mood_energy">energy</string>
+    <string name="mood_energy_line">high-voltage tracks to keep you moving.</string>
+    <string name="mood_relax">relax</string>
+    <string name="mood_relax_line">easy, soothing sounds to slow things down.</string>
+    <string name="mood_feeling_blue">feeling blue</string>
+    <string name="mood_feeling_blue_line">sad songs for when you need them.</string>
+    <string name="mood_feel_good">feel good</string>
+    <string name="mood_feel_good_line">bright, upbeat songs to lift the day.</string>
+    <string name="mood_focus">focus</string>
+    <string name="mood_focus_line">steady music to keep you in the zone.</string>
+    <string name="mood_heartbreak">heartbreak</string>
+    <string name="mood_heartbreak_line">breakup anthems, one tear at a time.</string>
+    <string name="mood_love">love</string>
+    <string name="mood_love_line">romantic songs for the moment.</string>
+    <string name="find_your_mood">find your mood</string>
+    <string name="mood_after_hours">after hours</string>
+    <string name="mood_after_hours_line">late-night grooves for when the city goes quiet.</string>
+    <string name="mood_alone_time">alone time</string>
+    <string name="mood_alone_time_line">mellow songs for time to yourself.</string>
+    <string name="mood_chill">chill</string>
+    <string name="mood_chill_line">laid-back sounds to take it easy.</string>
+    <string name="mood_commuting">commuting</string>
+    <string name="mood_commuting_line">the right soundtrack for the road.</string>
+    <string name="mood_eating_cooking">eating &amp; cooking</string>
+    <string name="mood_eating_cooking_line">warm, easy music for the kitchen and the table.</string>
+    <string name="mood_evening">evening</string>
+    <string name="mood_evening_line">gentle songs to wind the day down.</string>
+    <string name="mood_fitness">fitness</string>
+    <string name="mood_fitness_line">hard-hitting tracks to push you further.</string>
+    <string name="mood_gaming">gaming</string>
+    <string name="mood_gaming_line">soundtracks to level up to.</string>
+    <string name="mood_home">home</string>
+    <string name="mood_home_line">easy listening for a slow day in.</string>
+    <string name="mood_morning">morning</string>
+    <string name="mood_morning_line">bright songs to start the day right.</string>
+    <string name="mood_motivation">motivation</string>
+    <string name="mood_motivation_line">anthems to get you up and going.</string>
+    <string name="mood_outdoors">outdoors</string>
+    <string name="mood_outdoors_line">music for fresh air and open roads.</string>
+    <string name="mood_party">party</string>
+    <string name="mood_party_line">crowd-pleasers to keep the night going.</string>
+    <string name="mood_sleep">sleep</string>
+    <string name="mood_sleep_line">soft, calming sounds to drift off to.</string>
+    <string name="mood_social">social</string>
+    <string name="mood_social_line">songs everyone in the room will know.</string>
+    <string name="mood_sports">sports</string>
+    <string name="mood_sports_line">game-day energy, start to finish.</string>
+    <string name="mood_summertime">summertime sounds</string>
+    <string name="mood_summertime_line">sunny songs for long, warm days.</string>
+    <string name="mood_holiday">holiday</string>
+    <string name="mood_holiday_line">festive favourites for the season.</string>
+    <string name="mood_weekend">weekend</string>
+    <string name="mood_weekend_line">feel-good music for your days off.</string>
+    <string name="mood_wellbeing">wellbeing</string>
+    <string name="mood_wellbeing_line">calm music for mindfulness and yoga.</string>
+    <string name="mood_work">work</string>
+    <string name="mood_work_line">steady instrumentals to get things done.</string>
+    <string name="video_quality">video quality</string>
+    <string name="video_quality_auto">auto</string>
+    <string name="mix_view_bars">%1$d bars</string>
+    <string name="mix_view_one_bar">1 bar</string>
+    <string name="mix_view_seconds">%1$d sec</string>
+    <string name="mix_view_bpm">%1$d bpm</string>
+    <string name="automix_overview_unavailable">no automix transition coming up</string>
+    <string name="queue_selected_count">%1$d selected</string>
+    <string name="queue_select_all">select all</string>
+    <string name="queue_select">select</string>
+    <string name="queue_close_selection">close selection mode</string>
+    <string name="queue_add_to_playlist">playlist</string>
+    <string name="queue_download">download</string>
+    <string name="queue_selection_remove">remove</string>
+    <string name="queue_add_all_to_playlist">add all to playlist</string>
+</resources>
