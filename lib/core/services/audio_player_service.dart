@@ -6,6 +6,7 @@ import 'package:classipod/core/models/music_metadata.dart';
 import 'package:classipod/core/models/playback_shuffle_mode.dart';
 import 'package:classipod/core/providers/filtered_audio_files_provider.dart';
 import 'package:classipod/core/services/playback/library_audio_handler.dart';
+import 'package:classipod/core/services/sound_effects_service.dart';
 import 'package:classipod/core/services/playback/playback_session.dart';
 import 'package:classipod/core/subsonic/subsonic_controller.dart';
 import 'package:classipod/features/music/album/models/album_model.dart';
@@ -19,8 +20,16 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:hive_ce/hive.dart';
 import 'package:just_audio/just_audio.dart';
 
-final audioPlayerProvider = Provider<AudioPlayer>((_) {
-  return AudioPlayer();
+final audioPlayerProvider = Provider<AudioPlayer>((ref) {
+  final equalizer = ref.read(androidEqualizerProvider);
+  final loudness = ref.read(androidLoudnessEnhancerProvider);
+  // Reading the controller starts loading and applying the saved settings.
+  ref.read(soundEffectsProvider);
+  return AudioPlayer(
+    audioPipeline: equalizer == null || loudness == null
+        ? null
+        : AudioPipeline(androidAudioEffects: [loudness, equalizer]),
+  );
 });
 
 final libraryAudioHandlerProvider = Provider<LibraryAudioHandler>((ref) {

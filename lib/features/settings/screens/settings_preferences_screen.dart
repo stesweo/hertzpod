@@ -32,6 +32,7 @@ enum _SettingsDisplayItems {
   splitScreenEnabled,
   immersiveMode,
   showAppTutorial,
+  equalizer,
   librarySettings,
   resetSettings,
   donate;
@@ -70,6 +71,8 @@ enum _SettingsDisplayItems {
         return context.localization.immersiveModeSettingTitle;
       case showAppTutorial:
         return context.localization.showAppTutorialSettingTitle;
+      case equalizer:
+        return 'Equalizer';
       case librarySettings:
         return context.localization.librarySettingsScreenTitle;
       case resetSettings:
@@ -173,6 +176,9 @@ class _SettingsScreenState extends ConsumerState<SettingsScreen>
         await ref
             .read(settingsPreferencesControllerProvider.notifier)
             .showAppTutorial();
+        break;
+      case _SettingsDisplayItems.equalizer:
+        context.goNamed(Routes.equalizer.name);
         break;
       case _SettingsDisplayItems.librarySettings:
         context.goNamed(Routes.librarySettings.name);

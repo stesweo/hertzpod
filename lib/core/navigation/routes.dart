@@ -34,6 +34,7 @@ import 'package:classipod/features/settings/controller/exclude_directories_contr
 import 'package:classipod/features/settings/controller/settings_preferences_controller.dart';
 import 'package:classipod/features/settings/screens/about_screen.dart';
 import 'package:classipod/features/settings/screens/device_color_selection_screen.dart';
+import 'package:classipod/features/settings/screens/equalizer_screen.dart';
 import 'package:classipod/features/settings/screens/exclude_directories_screen.dart';
 import 'package:classipod/features/settings/screens/language_selection_screen.dart';
 import 'package:classipod/features/settings/screens/library_settings_screen.dart';
@@ -55,6 +56,7 @@ enum Routes {
   about,
   language,
   deviceColor,
+  equalizer,
   excludeDirectories,
   missingTracks,
   nowPlaying,
@@ -103,6 +105,8 @@ enum Routes {
         return context.localization.languageScreenTitle;
       case deviceColor:
         return context.localization.deviceColorSettingTitle;
+      case equalizer:
+        return 'Equalizer';
       case missingTracks:
         return context.localization.missingTracksTitle;
       case excludeDirectories:
@@ -245,6 +249,13 @@ final routerProvider = Provider(
                         pageBuilder: (context, state) => const CupertinoPage(
                           child: ScreenPageContent(child: AboutScreen()),
                         ),
+                      ),
+                      GoRoute(
+                        path: Routes.equalizer.name,
+                        name: Routes.equalizer.name,
+                        parentNavigatorKey: menuNavigatorKey,
+                        pageBuilder: (context, state) =>
+                            const CupertinoPage(child: EqualizerScreen()),
                       ),
                       GoRoute(
                         path: Routes.language.name,
