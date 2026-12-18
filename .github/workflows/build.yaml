@@ -34,7 +34,7 @@ jobs:
         continue-on-error: true
         run: flutter test --no-pub
       - name: Build APK
-        run: flutter build apk --release --flavor production --split-per-abi --target-platform android-arm64
+        run: flutter build apk --release --flavor production --target-platform android-arm64
       - uses: actions/upload-artifact@v4
         with:
           name: clickpod-apk
@@ -43,6 +43,6 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          cp build/app/outputs/flutter-apk/app-arm64-v8a-production-release.apk ClickPod.apk
+          cp build/app/outputs/flutter-apk/app-production-release.apk ClickPod.apk
           gh release delete latest --cleanup-tag --yes || true
           gh release create latest ClickPod.apk --title "Latest build" --notes "Build of ${GITHUB_SHA::7}" --prerelease
