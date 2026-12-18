@@ -411,8 +411,6 @@ void main() {
       playPauseButtonGlobalKey: DeviceAction.playPause,
     }.entries) {
       actions.clear();
-      // ignore: avoid_print
-      print('DBG ${entry.value} at ${tester.getCenter(find.byKey(entry.key))} wheel ${tester.getRect(find.byType(DeviceControls))}');
       await tester.tap(find.byKey(entry.key));
       await tester.pump();
       expect(actions, [entry.value]);

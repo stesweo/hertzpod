@@ -32,6 +32,7 @@ class _DeviceControlsState extends ConsumerState<DeviceControls> {
   WheelGesture? _gesture;
   int? _pointer;
   Offset _downPosition = Offset.zero;
+  Offset _shift = Offset.zero;
   Timer? _longPressTimer;
   bool _longPressed = false;
 
@@ -40,8 +41,11 @@ class _DeviceControlsState extends ConsumerState<DeviceControls> {
 
   void _onPointerDown(PointerDownEvent event, WheelGesture gesture) {
     if (_pointer != null) return;
-    final position = event.localPosition;
     final radius = gesture.diameter / 2;
+    // The touch box can be larger than the wheel drawn in it.
+    final box = context.size ?? Size.square(gesture.diameter);
+    _shift = Offset(radius, radius) - box.center(Offset.zero);
+    final position = event.localPosition + _shift;
     if ((position - Offset(radius, radius)).distance > radius) return;
     _pointer = event.pointer;
     _gesture = gesture..down(position);
@@ -59,7 +63,7 @@ class _DeviceControlsState extends ConsumerState<DeviceControls> {
   void _onPointerMove(PointerMoveEvent event) {
     final gesture = _gesture;
     if (event.pointer != _pointer || gesture == null) return;
-    final steps = gesture.move(event.localPosition);
+    final steps = gesture.move(event.localPosition + _shift);
     if (gesture.moved) _longPressTimer?.cancel();
     if (_longPressed || steps == 0) return;
     ref.read(splitScreenControllerProvider.notifier).onClickWheelScroll();
