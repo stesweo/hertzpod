@@ -1,0 +1,43 @@
+name: Build
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  android:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+      - uses: subosito/flutter-action@v2
+        with:
+          flutter-version-file: pubspec.yaml
+      - name: Dependencies
+        run: |
+          flutter pub get
+          flutter gen-l10n
+      - name: Analyze
+        run: dart analyze --no-fatal-warnings
+      - name: Test
+        run: flutter test --no-pub
+      - name: Build APK
+        run: flutter build apk --release --flavor production --split-per-abi --target-platform android-arm64
+      - uses: actions/upload-artifact@v4
+        with:
+          name: clickpod-apk
+          path: build/app/outputs/flutter-apk/*.apk
+      - name: Publish release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          cp build/app/outputs/flutter-apk/app-arm64-v8a-production-release.apk ClickPod.apk
+          gh release delete latest --cleanup-tag --yes || true
+          gh release create latest ClickPod.apk --title "Latest build" --notes "Build of ${GITHUB_SHA::7}" --prerelease
