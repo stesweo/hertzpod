@@ -20,6 +20,10 @@ jobs:
       - uses: subosito/flutter-action@v2
         with:
           flutter-version-file: pubspec.yaml
+      - name: Native packages
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y libcurl4-openssl-dev libgtk-3-dev libx11-dev libxi-dev pkg-config
       - name: Dependencies
         run: |
           flutter pub get
