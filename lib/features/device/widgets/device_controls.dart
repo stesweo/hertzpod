@@ -2,6 +2,7 @@ import 'dart:async';
 import 'dart:math' as math;
 
 import 'package:classipod/core/constants/assets.dart';
+import 'package:classipod/core/constants/constants.dart';
 import 'package:classipod/core/constants/keys.dart';
 import 'package:classipod/core/custom_painter/next_button_custom_painter.dart';
 import 'package:classipod/core/custom_painter/play_pause_button_custom_painter.dart';
